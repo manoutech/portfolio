@@ -323,7 +323,7 @@ section h2 {
 
 .card img {
   width: 100%;
-  height: 180px; /* fixe la hauteur de l’image */
+  height: auto; /* fixe la hauteur de l’image */
   object-fit: cover; /* recadre l’image sans la déformer */
 }
 
